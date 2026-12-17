@@ -3650,6 +3650,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"cross-spawn@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "cross-spawn@npm:8.0.0"
+  dependencies:
+    path-key: "npm:^4.0.0"
+    shebang-command: "npm:^2.0.0"
+  checksum: 10c0/992d1d40e781bd45606c37f9c858741e2cf330ec5eee0dcec10df08f4f78c811f1690b8b1691cb3bf14307e64ded9bc4894fdc3417003717e4b1ad0f5a70f591
+  languageName: node
+  linkType: hard
+
 "css.escape@npm:^1.5.1":
   version: 1.5.1
   resolution: "css.escape@npm:1.5.1"
@@ -5510,7 +5520,7 @@ __metadata:
     "@types/react": "npm:^19.2.18"
     "@types/react-dom": "npm:^19.2.5"
     c8: "npm:^12.0.0"
-    cross-spawn: "npm:^7.0.6"
+    cross-spawn: "npm:^8.0.0"
     eslint: "npm:^10.16.0"
     jest: "npm:30.5.2"
     jest-environment-jsdom: "npm:^30.5.2"
@@ -7314,6 +7324,13 @@ __metadata:
   version: 3.1.1
   resolution: "path-key@npm:3.1.1"
   checksum: 10c0/748c43efd5a569c039d7a00a03b58eecd1d75f3999f5a28303d75f521288df4823bc057d8784eb72358b2895a05f29a070bc9f1f17d28226cc4e62494cc58c4c
+  languageName: node
+  linkType: hard
+
+"path-key@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "path-key@npm:4.0.0"
+  checksum: 10c0/794efeef32863a65ac312f3c0b0a99f921f3e827ff63afa5cb09a377e202c262b671f7b3832a4e64731003fa94af0263713962d317b9887bd1e0c48a342efba3
   languageName: node
   linkType: hard
 
